@@ -1,0 +1,54 @@
+{
+  "agents": [],
+  "models": [],
+  "tools": [
+    {
+      "name": "web_search",
+      "title": "网络搜索",
+      "description": "通过搜索引擎获取实时网络信息",
+      "enabled": true
+    },
+    {
+      "name": "file_system",
+      "title": "文件系统",
+      "description": "读取与写入本地项目文件",
+      "enabled": true
+    },
+    {
+      "name": "terminal",
+      "title": "终端命令",
+      "description": "在沙箱环境中执行 Shell 命令",
+      "enabled": true
+    },
+    {
+      "name": "browser",
+      "title": "浏览器控制",
+      "description": "自动化操作网页并提取内容",
+      "enabled": false
+    },
+    {
+      "name": "code_runner",
+      "title": "代码执行",
+      "description": "运行 Python / Node.js 代码片段",
+      "enabled": false
+    },
+    {
+      "name": "http_request",
+      "title": "HTTP 请求",
+      "description": "调用外部 API 接口",
+      "enabled": false
+    },
+    {
+      "name": "database",
+      "title": "数据库访问",
+      "description": "查询与操作数据库",
+      "enabled": false
+    },
+    {
+      "name": "memory",
+      "title": "记忆存储",
+      "description": "智能体长期 / 短期记忆读写",
+      "enabled": true
+    }
+  ]
+}
