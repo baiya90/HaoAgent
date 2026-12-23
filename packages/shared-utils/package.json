@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "main": "index.js",
-  "description": "示例共享工具包",
+  "description": "HaoAgent: A lightweight, extensible agent framework by zhanghao.",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   }
