@@ -7,6 +7,10 @@
     "apps/*"
   ],
   "scripts": {
+    "dev:api": "npm run start:dev --workspace @monorepo/api",
+    "build:api": "npm run build --workspace @monorepo/api",
+    "start:api": "npm run start:prod --workspace @monorepo/api",
+    "test:api": "npm run test --workspace @monorepo/api",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "engines": {

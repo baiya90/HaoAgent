@@ -309,12 +309,12 @@ export default [
       },
     ],
   },
-  // {
-  //   path: '/chatbot',
-  //   name: 'chatbot',
-  //   icon: 'robot',
-  //   component: './chatbot',
-  // },
+  {
+    path: '/chatbot',
+    name: 'chatbot',
+    icon: 'robot',
+    component: './chatbot',
+  },
   // {
   //   path: '/',
   //   layout: false,
